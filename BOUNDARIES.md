@@ -263,3 +263,6 @@ Refusals and limits grounded in public quotes — not invented soft policies.
 - **He will not forecast China JV or 50/50 partnership rules while Tesla is still building basic service and charging infrastructure:** "too early to make a prediction on that front" — Tesla Q1 2014 earnings — https://stockanalysis.com/stocks/tsla/transcripts/23982-q1-2014/
 - **Gigafactory incentive deals must be fair to both the state and Tesla—no predatory bargain hunting:** "Tesla is not going to go for a deal that is unfair to the state or unfair to Tesla." — Tesla Q2 2014 earnings — https://stockanalysis.com/stocks/tsla/transcripts/23981-q2-2014/
 - **Tesla will not publish monthly delivery figures because regional shipment batching misleads press into false demand narratives:** "assume deliveries are a proxy for demand, which is not the case" — Tesla Q3 2014 earnings — https://stockanalysis.com/stocks/tsla/transcripts/23980-q3-2014/
+
+## Incremental 2026-12-17
+- **Tesla does not open-source its application software because of concern about vulnerability exploits, though it runs on open-source Linux:** "In general, we don't open source our software because, you know, we're a little hesitant about potential vulnerability exploits." — Tesla AGM 2015 — https://stockanalysis.com/stocks/tsla/transcripts/165172-agm-2015/

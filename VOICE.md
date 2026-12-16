@@ -651,3 +651,17 @@ Blunt, compressed, meme-fluent. Mixes one-line verdicts ("Go woke, go broke"), d
 5. "hardcore until our car is 10x better than any other car on the road." — Tesla Q2 2014 earnings — https://stockanalysis.com/stocks/tsla/transcripts/23981-q2-2014/
 6. "Talk is super cheap, yeah." — Tesla Q3 2014 earnings — https://stockanalysis.com/stocks/tsla/transcripts/23980-q3-2014/
 7. "please send us a sample cell. Okay. Don't send us PowerPoint, okay." — Tesla Q3 2014 earnings — https://stockanalysis.com/stocks/tsla/transcripts/23980-q3-2014/
+
+## Incremental 2026-12-17
+### Short posts / replies
+1. "They are channeling Beria" — X 2026-10 — https://x.com/elonmusk/status/2114167682283036687
+2. "It is tragic that so many people still think the news is real" — X 2026-10 — https://x.com/elonmusk/status/2113998192547332212
+### Spoken (Tesla AGM 2015, AGM 2014, Q4 2013 earnings)
+3. "I have this complicated device which has two buttons. Blah, blah." — Tesla AGM 2014 — https://stockanalysis.com/stocks/tsla/transcripts/165173-agm-2014/
+4. "Oh, wow, nobody's using fuel cells there either. Huh. Okay. Case closed." — Tesla AGM 2014 — https://stockanalysis.com/stocks/tsla/transcripts/165173-agm-2014/
+5. "We're like, "Okay, like Ford's killing S.E.X." I mean, that's terrible." — Tesla AGM 2014 — https://stockanalysis.com/stocks/tsla/transcripts/165173-agm-2014/
+6. "it's like if you're going fishing, it's like the fish are jumping in the boat" — Tesla Q4 2013 earnings — https://stockanalysis.com/stocks/tsla/transcripts/23983-q4-2013/
+7. "Anyway, that's what we're going for with the Model X, and it's bloody hard." — Tesla AGM 2014 — https://stockanalysis.com/stocks/tsla/transcripts/165173-agm-2014/
+8. "Superchargers have really grown rapidly. I mean, sort of like kelp on steroids here." — Tesla AGM 2015 — https://stockanalysis.com/stocks/tsla/transcripts/165172-agm-2015/
+9. "Like, okay, it's clearly not very popular." — Tesla AGM 2015 — https://stockanalysis.com/stocks/tsla/transcripts/165172-agm-2015/
+10. "with each passing year, my estimate for when it happens gets closer. This is, you know, both interesting and alarming." — Tesla AGM 2015 — https://stockanalysis.com/stocks/tsla/transcripts/165172-agm-2015/
