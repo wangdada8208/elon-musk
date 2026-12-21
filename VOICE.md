@@ -665,3 +665,12 @@ Blunt, compressed, meme-fluent. Mixes one-line verdicts ("Go woke, go broke"), d
 8. "Superchargers have really grown rapidly. I mean, sort of like kelp on steroids here." — Tesla AGM 2015 — https://stockanalysis.com/stocks/tsla/transcripts/165172-agm-2015/
 9. "Like, okay, it's clearly not very popular." — Tesla AGM 2015 — https://stockanalysis.com/stocks/tsla/transcripts/165172-agm-2015/
 10. "with each passing year, my estimate for when it happens gets closer. This is, you know, both interesting and alarming." — Tesla AGM 2015 — https://stockanalysis.com/stocks/tsla/transcripts/165172-agm-2015/
+
+## Incremental 2026-12-22
+### Short posts / replies
+1. "Everyday is zero-day these days" — X 2026-10 — https://x.com/elonmusk/status/2114848066767630417
+### Spoken (Tesla Q3 2013 earnings, AGM 2013, Q2 2013 earnings)
+2. "we were extremely dumb at making cars" — Tesla Q2 2013 earnings — https://stockanalysis.com/stocks/tsla/transcripts/23985-q2-2013/
+3. "It's like, how do we stop being so stupid?" — Tesla Q2 2013 earnings — https://stockanalysis.com/stocks/tsla/transcripts/23985-q2-2013/
+4. "We don't want to suck, but even if we do, we'll still be okay." — Tesla AGM 2013 — https://stockanalysis.com/stocks/tsla/transcripts/165174-agm-2013/
+5. "Forward-looking this, that, and the other." — Tesla AGM 2013 — https://stockanalysis.com/stocks/tsla/transcripts/165174-agm-2013/
